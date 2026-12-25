@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+langchain-core
+langchain-groq
+langgraph
+ddgs
+motor
+celery
+redis
+python-dotenv
+requests
+edge-tts
+yt-dlp
+python-multipart
+pypdf
